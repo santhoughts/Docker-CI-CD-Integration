@@ -21,7 +21,7 @@ public class AuthTests {
     
     @BeforeSuite
     public void setupExtent() {
-        ExtentSparkReporter spark = new ExtentSparkReporter("ExtentReport.html");
+        ExtentSparkReporter spark = new ExtentSparkReporter("target/extent-report/extent.html");
         extent = new ExtentReports();
         extent.attachReporter(spark);
     }
