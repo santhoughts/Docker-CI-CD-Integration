@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="DemoBlazeSuite" parallel="classes" thread-count="4" preserve-order="true">    
+    <!-- High Priority Tests -->
+    <test name="HighPriorityTests">
+        <classes>
+            <class name="com.demoblaze.tests.AuthTests"/>
+            <class name="com.demoblaze.tests.CartTests"/>
+            <class name="com.demoblaze.tests.BrowsingTests"/>
+            <class name="com.demoblaze.tests.ContactTests"/>
+            <class name="com.demoblaze.tests.NavigationTests"/>
+            <class name="com.demoblaze.tests.OrderTests"/>
+        </classes>
+    </test>
+
+    <!-- Medium Priority Tests -->
+    <test name="MediumPriorityTests">
+        <classes>
+            <class name="com.demoblaze.tests.AuthTests"/>
+            <class name="com.demoblaze.tests.CartTests"/>
+            <class name="com.demoblaze.tests.BrowsingTests"/>
+            <class name="com.demoblaze.tests.ContactTests"/>
+            <class name="com.demoblaze.tests.NavigationTests"/>
+            <class name="com.demoblaze.tests.OrderTests"/>
+        </classes>
+    </test>
+
+    <!-- Low Priority Tests -->
+    <test name="LowPriorityTests">
+        <classes>
+            <class name="com.demoblaze.tests.AuthTests"/>
+            <class name="com.demoblaze.tests.CartTests"/>
+            <class name="com.demoblaze.tests.BrowsingTests"/>
+            <class name="com.demoblaze.tests.ContactTests"/>
+            <class name="com.demoblaze.tests.NavigationTests"/>
+            <class name="com.demoblaze.tests.OrderTests"/>
+        </classes>
+    </test>
+
+</suite>
